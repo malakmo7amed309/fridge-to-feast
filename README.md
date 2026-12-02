@@ -1,8 +1,10 @@
 # Fridge to Feast
 
-Tell it what is in your fridge and get real Egyptian recipes ranked by what you can cook right now - koshary, molokhia, ta'ameya, bamia and more - with the few missing items listed for each one.
+Tell it what is in your fridge and get Egyptian recipes ranked by what you can cook right now, with the few missing items listed for each one.
 
 **Live demo:** https://malakmo7amed309.github.io/fridge-to-feast/
+
+![Screenshot](docs/screenshot.png)
 
 ## Standout feature
 
@@ -27,7 +29,3 @@ npm run build
 ```
 
 The build emits one self-contained `dist/index.html`, which GitHub Pages serves from the `docs/` folder.
-
-## Screenshot
-
-![Fridge to Feast](docs/screenshot.png)
